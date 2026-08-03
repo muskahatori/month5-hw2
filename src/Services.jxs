@@ -1,0 +1,14 @@
+const Services = () => {
+  return (
+    <div>
+      <h1>Наши услуги</h1>
+      <ul>
+        <li>Разработка сайтов</li>
+        <li>Дизайн интерфейсов</li>
+        <li>SEO-оптимизация</li>
+      </ul>
+    </div>
+  );
+};
+
+export default Services;
